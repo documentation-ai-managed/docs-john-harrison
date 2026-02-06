@@ -19,6 +19,10 @@
             "icon": "rocket",
             "pages": [
               {
+                "title": "Getting Started",
+                "path": "new-doc"
+              },
+              {
                 "title": "Introduction",
                 "path": "introduction",
                 "icon": "home"

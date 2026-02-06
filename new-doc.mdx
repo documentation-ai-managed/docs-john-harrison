@@ -1,0 +1,220 @@
+---
+title: Getting Started
+description: A concise first-time setup guide for this documentation starter kit, including prerequisites, a 10‑minute path, and pointers to key docs.
+---
+
+## Overview
+
+This page gives you a fast, practical path to start using and customizing this documentation starter kit. You will:
+
+- Confirm prerequisites
+- Walk through a 10‑minute first edit flow
+- Capture account or project setup steps (as placeholders)
+- Learn where to find the most important docs
+- See quick troubleshooting tips
+
+<Callout kind="info">
+
+You can treat this site as a template for your own docs. Replace the placeholder text and steps with details specific to your product and workflow.
+
+</Callout>
+
+## Prerequisites
+
+Before you customize this starter kit, make sure you have:
+
+- A recent Node.js and package manager installation (for example, `npm` or `pnpm`)
+- Basic familiarity with markdown and simple JSX-like components
+- Local access to this repository (cloned or downloaded)
+- A code editor with markdown or MDX support
+
+If your setup instructions differ, edit this section to match your environment and tooling.
+
+## Your first 10 minutes
+
+Use this short path to prove that you can run the docs locally and make a visible change.
+
+<Steps>
+  <Step title="Install dependencies" icon="download" title-type="p">
+
+  - Open a terminal in your project root.
+  - Install dependencies using your preferred package manager (for example, `npm install`).
+  - Wait for the install to complete without errors.
+
+  ```bash
+  # example
+  npm install
+  ```
+
+  </Step>
+
+  <Step title="Run the docs locally" icon="play-circle" title-type="p">
+
+  - Start the local development server (for example, `npm run dev`).
+  - Note the URL printed in your terminal, usually `http://localhost:3000`.
+  - Open the URL in your browser and confirm the docs site loads.
+
+  ```bash
+  npm run dev
+  ```
+
+  </Step>
+
+  <Step title="Make a small content change" icon="edit" title-type="p">
+
+  - In your editor, open an existing page such as `/introduction.mdx` or `/quickstart.mdx`.
+  - Change a visible line of copy, like a heading or short paragraph.
+  - Save the file and confirm the browser hot-reloads with your change.
+
+  </Step>
+
+  <Step title="Add or edit a section" icon="plus" title-type="p">
+
+  - Open `new-doc.mdx` (this page) or another target page.
+  - Add a short section with a `##` heading and a sentence or two of text.
+  - Save and verify that your new section appears in the rendered page.
+
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+
+When you are happy with your first edits, commit the changes to source control. This makes it easier to experiment and roll back if needed.
+
+</Callout>
+
+## Account and project setup (placeholders)
+
+Use this section to document how someone should prepare their account or project before they rely on your docs. Replace the placeholder bullets with real steps tailored to your environment.
+
+<Steps>
+  <Step title="Define what users must create" icon="settings" title-type="p">
+
+  - List any required accounts (for example, organization account, workspace).
+  - List any required resources (for example, project, environment, API key).
+  - Decide which steps belong in this page vs dedicated guides.
+
+  </Step>
+
+  <Step title="Draft minimal setup steps" icon="list-ordered" title-type="p">
+
+  - Write 3–5 short steps that users must complete before following deeper guides.
+  - Keep commands and UI actions concrete and copy‑pasteable.
+  - Use this section as a high‑level checklist, and link to detailed guides where needed.
+
+  </Step>
+
+  <Step title="Link to detailed setup guides" icon="arrow-right" title-type="p">
+
+  - If you already have a setup guide, reference it from here.
+  - If not, create one under the Help Center or Guides section and link to it.
+  - Ensure each prerequisite step has a clear destination for more detail.
+
+  </Step>
+</Steps>
+
+## Where to go next
+
+Once your environment is running and you have made a first edit, use these core docs to explore and customize the site.
+
+<Columns cols={3}>
+  <Card title="Introduction" href="/introduction" icon="home" horizontal="false">
+
+  High-level overview of this starter kit and how the docs are structured.
+
+  </Card>
+
+  <Card title="Quickstart" href="/quickstart" icon="zap" horizontal="false">
+
+  Minimal, hands-on steps to edit content and preview changes quickly.
+
+  </Card>
+
+  <Card title="Core Concepts" href="/concepts" icon="book-open" horizontal="false">
+
+  Background on how pages, navigation, and components fit together.
+
+  </Card>
+</Columns>
+
+<Columns cols={3}>
+  <Card title="Components" href="/components" icon="code" horizontal="false">
+
+  Gallery and usage notes for common MDX components used across the site.
+
+  </Card>
+
+  <Card title="API Authentication" href="/authentication" icon="lock" horizontal="false">
+
+  Reference for securing API requests and configuring authentication details.
+
+  </Card>
+
+  <Card title="Help Center" href="/help-center" icon="help-circle" horizontal="false">
+
+  FAQs, troubleshooting guides, and how to create or organize new documentation.
+
+  </Card>
+</Columns>
+
+## Editing and component references
+
+As you customize this page or others, you will likely use common components such as callouts, steps, and code examples.
+
+<Columns cols={3}>
+  <Card title="Callouts" href="/components/callouts" icon="info" horizontal="false">
+
+  Learn how to highlight tips, alerts, and important notes with callout blocks.
+
+  </Card>
+
+  <Card title="Steps" href="/components/steps" icon="list-ordered" horizontal="false">
+
+  Create clear, ordered instructions using the steps and step components.
+
+  </Card>
+
+  <Card title="Code & Tabs" href="/components/code" icon="terminal" horizontal="false">
+
+  Document commands, code samples, and multi-language examples with tabs.
+
+  </Card>
+</Columns>
+
+If you add new components, follow the same patterns and keep their usage documented under the Components section.
+
+## Quick troubleshooting tips
+
+Use these common checks if something does not work as expected while getting started.
+
+<Steps>
+  <Step title="Docs site does not load" icon="alert-triangle" title-type="p">
+
+  - Confirm the development server is running in your terminal.
+  - Check that the URL and port in your browser match the dev server output.
+  - Restart the dev command if you changed dependencies or configuration.
+
+  </Step>
+
+  <Step title="Changes do not appear" icon="refresh-ccw" title-type="p">
+
+  - Confirm you are editing the correct `.mdx` file (for example, `new-doc.mdx` for this page).
+  - Save the file and wait a moment for the hot reload to complete.
+  - Hard refresh the browser if the content still looks stale.
+
+  </Step>
+
+  <Step title="Page is missing in the sidebar" icon="folder" title-type="p">
+
+  - Make sure the page file exists in the repo.
+  - Confirm the page is listed in `documentation.json` with the correct path.
+  - See the troubleshooting article in the Help Center for navigation issues.
+
+  </Step>
+</Steps>
+
+<Callout kind="info">
+
+For more detailed help, visit the Help Center home at `/help-center`, including FAQs, troubleshooting, and guides such as creating your first page.
+
+</Callout>
